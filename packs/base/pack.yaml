@@ -1,0 +1,4 @@
+name: base
+title: 共通
+description: 業種を問わない形（メール・電話・郵便番号・URL など）と、伏せてはいけない一般の言葉。いつも使う。
+always: true

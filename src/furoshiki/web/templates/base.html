@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}furoshiki{% endblock %}</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/static/logo.svg" alt="">furoshiki</a>
+  <nav>
+    <a href="/settings" class="llm {{ 'on' if llm_on else 'off' }}" title="LLM の設定">
+      LLM：{{ llm_label if llm_on else 'なし' }}</a>
+  </nav>
+</header>
+<main>
+  {% if msg %}<div class="flash ok">{{ msg }}</div>{% endif %}
+  {% if error %}<div class="flash err">{{ error }}</div>{% endif %}
+  {% block body %}{% endblock %}
+</main>
+<footer class="band"></footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

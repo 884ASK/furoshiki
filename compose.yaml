@@ -1,0 +1,69 @@
+# furoshiki — docker compose up -d        (the screen: http://localhost:8765)
+#
+# The LLM is optional (everything works without it). Choose one:
+#   bundled, NVIDIA GPU:   docker compose --profile llm up -d       Ollama + LLM-jp-4.1 8B (GGUF in ./models)
+#   bundled, no GPU:       docker compose --profile llm-cpu up -d   the same on the CPU (slow)
+#   already on this PC:    no profile; in the screen's settings: http://host.docker.internal:11434/v1
+#                          (Ollama on a Mac: run it outside Docker to use the Mac's GPU)
+# The screen starts set to the bundled one (http://llm:11434/v1, model llm-jp-4.1-8b); change it in the settings.
+x-ollama: &ollama
+  image: ollama/ollama:0.40.21
+  volumes:
+    - "${FUROSHIKI_MODELS:-./models}:/models:ro"
+    - ollama:/root/.ollama
+  environment:
+    OLLAMA_NUM_PARALLEL: "4"             # furoshiki asks 4 questions at a time
+    OLLAMA_CONTEXT_LENGTH: "8192"
+    OLLAMA_FLASH_ATTENTION: "1"
+    OLLAMA_KEEP_ALIVE: "30m"
+  networks: { default: { aliases: [llm] } }
+  restart: unless-stopped                # no ports: only furoshiki reaches it
+
+x-setup: &setup
+  image: ollama/ollama:0.40.21
+  entrypoint: ["/bin/sh", "/setup/setup.sh"]
+  volumes:
+    - "${FUROSHIKI_MODELS:-./models}:/models:ro"
+    - ./deploy/ollama:/setup:ro
+  environment:
+    FUROSHIKI_MODEL_FILE: "${FUROSHIKI_MODEL_FILE:-llm-jp-4.1-8b-thinking-Q4_K_M.gguf}"
+  restart: "no"
+
+services:
+  app:
+    build: { context: ., target: app }
+    image: furoshiki:latest
+    ports: ["127.0.0.1:${FUROSHIKI_PORT:-8765}:8765"]      # this PC only
+    volumes: ["${FUROSHIKI_DATA_DIR:-./data}:/data"]
+    environment:   # how the folders look from outside the container (shown on the screen)
+      FUROSHIKI_INBOX_LABEL: "${FUROSHIKI_DATA_DIR:-./data}/in"
+      FUROSHIKI_EXIT_LABEL: "${FUROSHIKI_DATA_DIR:-./data}/out"
+      # the LLM the screen starts with, until it is changed in the settings. Without a bundled
+      # profile nothing answers there and furoshiki works without an LLM (FUROSHIKI_LLM_URL= : none)
+      FUROSHIKI_LLM_URL: "${FUROSHIKI_LLM_URL-http://llm:11434/v1}"
+      FUROSHIKI_LLM_MODEL: "${FUROSHIKI_LLM_MODEL:-llm-jp-4.1-8b}"
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    restart: unless-stopped
+
+  llm:
+    <<: *ollama
+    profiles: [llm]
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: 1, capabilities: [gpu] }]
+  llm-setup:
+    <<: *setup
+    profiles: [llm]
+    depends_on: [llm]
+
+  llm-cpu:
+    <<: *ollama
+    profiles: [llm-cpu]
+  llm-cpu-setup:
+    <<: *setup
+    profiles: [llm-cpu]
+    depends_on: [llm-cpu]
+
+volumes:
+  ollama:

@@ -1,0 +1,12 @@
+# 規格・材質・ねじ・電気の仕様・輸送など。品番の形に似ているが伏せてはいけないもの。
+re:^JIS(?:\s?[A-Z])?(?:\s?\d+)*(?:-\d+)?$
+re:^ISO\s?\d+(?:[-:]\d+)*$
+re:^IEC\s?\d+(?:-\d+)*$
+re:^(?:SUS|SS|SCM|SKD|SKH|S\d{2}C|SPCC|SPHC|SECC|A\d{4}|C\d{4})\d*[A-Z]*$
+re:^M\d+(?:\.\d+)?(?:[xX×]\d+(?:\.\d+)?)?$
+re:^\d+(?:\.\d+)?\s?(?:VDC|VAC|V|A|W|kW|Hz|MPa|kPa|N|N·m|rpm)$
+re:^(?:AC|DC)\s?\d+V$
+re:^(?:IP\d{2}|RoHS|REACH|UL|CE|PSE)$
+re:^(?:UPS|DHL|FedEx|EMS)$
+re:^(?:QC|QA|PDCA|5S|FMEA|PPAP|APQP|SPC|MSA|ERP|MES|BOM|BOP|NC|CNC|PLC)$
+re:^(?:JIS|ISO|IEC|ANSI|DIN|ASTM|JEC|JEM|JASO)$

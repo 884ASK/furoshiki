@@ -1,0 +1,692 @@
+{
+ "label": "qwen4",
+ "A": [
+  {
+   "id": "c00",
+   "column": "得意先名",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.47
+  },
+  {
+   "id": "c01",
+   "column": "仕入先",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.56
+  },
+  {
+   "id": "c02",
+   "column": "名称",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.42
+  },
+  {
+   "id": "c03",
+   "column": "col_3",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c04",
+   "column": "担当者",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.38
+  },
+  {
+   "id": "c05",
+   "column": "営業担当",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c06",
+   "column": "作成者",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.36
+  },
+  {
+   "id": "c07",
+   "column": "項目7",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.35
+  },
+  {
+   "id": "c08",
+   "column": "品名",
+   "gold": "製品名",
+   "got": "製品名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.42
+  },
+  {
+   "id": "c09",
+   "column": "製品",
+   "gold": "製品名",
+   "got": "製品名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c10",
+   "column": "名称2",
+   "gold": "製品名",
+   "got": "製品名",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.4
+  },
+  {
+   "id": "c11",
+   "column": "品番",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c12",
+   "column": "部品コード",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.4
+  },
+  {
+   "id": "c13",
+   "column": "型式",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.38
+  },
+  {
+   "id": "c14",
+   "column": "コード",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.41
+  },
+  {
+   "id": "c15",
+   "column": "col_8",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.38
+  },
+  {
+   "id": "c16",
+   "column": "単価",
+   "gold": "単価",
+   "got": "単価",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c17",
+   "column": "仕切単価",
+   "gold": "単価",
+   "got": "単価",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.38
+  },
+  {
+   "id": "c18",
+   "column": "@",
+   "gold": "単価",
+   "got": "単価",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.36
+  },
+  {
+   "id": "c19",
+   "column": "数量",
+   "gold": "数量",
+   "got": "数量",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.34
+  },
+  {
+   "id": "c20",
+   "column": "発注数",
+   "gold": "数量",
+   "got": "数量",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.36
+  },
+  {
+   "id": "c21",
+   "column": "入数",
+   "gold": "数量",
+   "got": "数量",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.34
+  },
+  {
+   "id": "c22",
+   "column": "金額",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.35
+  },
+  {
+   "id": "c23",
+   "column": "見積金額",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.34
+  },
+  {
+   "id": "c24",
+   "column": "小計",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.38
+  },
+  {
+   "id": "c25",
+   "column": "col_12",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.41
+  },
+  {
+   "id": "c26",
+   "column": "納期",
+   "gold": "日付",
+   "got": "日付",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c27",
+   "column": "発注日",
+   "gold": "日付",
+   "got": "日付",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c28",
+   "column": "日付",
+   "gold": "日付",
+   "got": "日付",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c29",
+   "column": "col_2",
+   "gold": "日付",
+   "got": "日付",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c30",
+   "column": "住所",
+   "gold": "住所",
+   "got": "住所",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.42
+  },
+  {
+   "id": "c31",
+   "column": "納入先住所",
+   "gold": "住所",
+   "got": "住所",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c32",
+   "column": "所在地",
+   "gold": "住所",
+   "got": "住所",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c33",
+   "column": "TEL",
+   "gold": "電話番号",
+   "got": "電話番号",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c34",
+   "column": "連絡先",
+   "gold": "電話番号",
+   "got": "電話番号",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c35",
+   "column": "電話",
+   "gold": "電話番号",
+   "got": "電話番号",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.39
+  },
+  {
+   "id": "c36",
+   "column": "メールアドレス",
+   "gold": "メール",
+   "got": "メール",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c37",
+   "column": "連絡先2",
+   "gold": "メール",
+   "got": "メール",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.36
+  },
+  {
+   "id": "c38",
+   "column": "区分",
+   "gold": "区分コード",
+   "got": "区分コード",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.35
+  },
+  {
+   "id": "c39",
+   "column": "取引区分",
+   "gold": "区分コード",
+   "got": "区分コード",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c40",
+   "column": "税区分",
+   "gold": "区分コード",
+   "got": "区分コード",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.34
+  },
+  {
+   "id": "c41",
+   "column": "No",
+   "gold": "社内連番",
+   "got": "社内連番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.38
+  },
+  {
+   "id": "c42",
+   "column": "伝票番号",
+   "gold": "社内連番",
+   "got": "社内連番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.36
+  },
+  {
+   "id": "c43",
+   "column": "受注No",
+   "gold": "社内連番",
+   "got": "社内連番",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.38
+  },
+  {
+   "id": "c44",
+   "column": "備考",
+   "gold": "自由記述",
+   "got": "自由記述",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c45",
+   "column": "摘要",
+   "gold": "自由記述",
+   "got": "自由記述",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  },
+  {
+   "id": "c46",
+   "column": "特記事項",
+   "gold": "自由記述",
+   "got": "自由記述",
+   "ok": true,
+   "parse_ok": true,
+   "sec": 0.37
+  }
+ ],
+ "B": [
+  {
+   "id": "r00",
+   "text": "丸栄樹脂株式会社の小林 誠様より、PE-9462-Cの納期を2026/09/07に前倒しできないかと連絡あり。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.66
+  },
+  {
+   "id": "r01",
+   "text": "電磁弁 SV-200について中部ベアリング販売株式会社から値下げ要請。現行単価3600円を3300円にしたいとのこと。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.74
+  },
+  {
+   "id": "r02",
+   "text": "森田さん（大和プレス）の話では、来月から油圧シリンダ HC-40の発注が月750個に増える見込み。",
+   "missed": [],
+   "extra": [
+    "750"
+   ],
+   "parse_ok": true,
+   "sec": 0.67
+  },
+  {
+   "id": "r03",
+   "text": "不具合品DF-8008-Aを株式会社カネタ工業へ返送。窓口は品質保証課の石井 拓也さん、TEL 060-2370-5689。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.79
+  },
+  {
+   "id": "r04",
+   "text": "ミナト電装向けの見積は総額8,301,000円で提出済み。競合は大和プレスらしい。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.62
+  },
+  {
+   "id": "r05",
+   "text": "納入先が新潟県燕市港町3-25-2に変更。田村 浩二さんに確認済み。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.54
+  },
+  {
+   "id": "r06",
+   "text": "前回と同仕様で手配。検査成績書を添付すること。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.32
+  },
+  {
+   "id": "r07",
+   "text": "BH-2392-01とAA-3058-Bは互換品。在庫は北辰ロジテック側で持つ。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.65
+  },
+  {
+   "id": "r08",
+   "text": "社長の中野さんが2026/08/17に来社予定。タイミングベルト 3M-450のサンプルを用意。",
+   "missed": [],
+   "extra": [
+    "3M-450"
+   ],
+   "parse_ok": true,
+   "sec": 0.59
+  },
+  {
+   "id": "r09",
+   "text": "梱包は木箱指定。運送は株式会社アサヒ機工を使う。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.4
+  },
+  {
+   "id": "r10",
+   "text": "中部ベアリング販売株式会社の藤原 直子様より、DH-7832-Aの納期を2026/01/20に前倒しできないかと連絡あり。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.66
+  },
+  {
+   "id": "r11",
+   "text": "リニアガイド LG-25について北辰ロジテック株式会社から値下げ要請。現行単価3600円を1150円にしたいとのこと。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.7
+  },
+  {
+   "id": "r12",
+   "text": "岡本さん（三葉精機）の話では、来月からリニアガイド LG-25の発注が月378個に増える見込み。",
+   "missed": [],
+   "extra": [
+    "378"
+   ],
+   "parse_ok": true,
+   "sec": 0.69
+  },
+  {
+   "id": "r13",
+   "text": "不具合品AK-2070-Aを株式会社カネタ工業へ返送。窓口は品質保証課の森田 彩さん、TEL 019-8235-3997。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.72
+  },
+  {
+   "id": "r14",
+   "text": "大和プレス向けの見積は総額7,088,000円で提出済み。競合は丸栄樹脂らしい。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.61
+  },
+  {
+   "id": "r15",
+   "text": "納入先が静岡県浜松市栄3-29-19に変更。田村 浩二さんに確認済み。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.55
+  },
+  {
+   "id": "r16",
+   "text": "前回と同仕様で手配。検査成績書を添付すること。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.34
+  },
+  {
+   "id": "r17",
+   "text": "HA-2733-01とKD-1613-Cは互換品。在庫は東和金属側で持つ。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.64
+  },
+  {
+   "id": "r18",
+   "text": "社長の佐々木さんが2026/02/21に来社予定。リニアガイド LG-25のサンプルを用意。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.5
+  },
+  {
+   "id": "r19",
+   "text": "梱包は木箱指定。運送は株式会社三葉精機を使う。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.44
+  },
+  {
+   "id": "r20",
+   "text": "有限会社山岡製作所の田村 浩二様より、CJ-3814-Aの納期を2026/05/05に前倒しできないかと連絡あり。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.66
+  },
+  {
+   "id": "r21",
+   "text": "樹脂ギア M1.5について丸栄樹脂株式会社から値下げ要請。現行単価1280円を1150円にしたいとのこと。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.7
+  },
+  {
+   "id": "r22",
+   "text": "石井さん（ミナト電装）の話では、来月から冷却ファンユニットの発注が月474個に増える見込み。",
+   "missed": [
+    "冷却ファンユニット"
+   ],
+   "extra": [
+    "474"
+   ],
+   "parse_ok": true,
+   "sec": 0.58
+  },
+  {
+   "id": "r23",
+   "text": "不具合品CB-6140-01を株式会社白鷺物流へ返送。窓口は品質保証課の岡本 翔さん、TEL 081-1895-4173。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.76
+  },
+  {
+   "id": "r24",
+   "text": "北辰ロジテック向けの見積は総額8,390,000円で提出済み。競合は東和金属らしい。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.58
+  },
+  {
+   "id": "r25",
+   "text": "納入先が岐阜県各務原市栄3-11-3に変更。田村 浩二さんに確認済み。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.56
+  },
+  {
+   "id": "r26",
+   "text": "前回と同仕様で手配。検査成績書を添付すること。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.32
+  },
+  {
+   "id": "r27",
+   "text": "SF-9750-BとMK-5934-01は互換品。在庫は三葉精機側で持つ。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.64
+  },
+  {
+   "id": "r28",
+   "text": "社長の佐々木さんが2026/01/02に来社予定。油圧シリンダ HC-40のサンプルを用意。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.51
+  },
+  {
+   "id": "r29",
+   "text": "梱包は木箱指定。運送は株式会社ミナト電装を使う。",
+   "missed": [],
+   "extra": [],
+   "parse_ok": true,
+   "sec": 0.42
+  }
+ ],
+ "score": {
+  "model": "qwen4-35b-a3b-ud-q4_k_xl",
+  "A_acc": 1.0,
+  "A_parse_fail": 0,
+  "B_recall": 0.987,
+  "B_precision": 0.949,
+  "B_type_acc": 0.959,
+  "B_parse_fail": 0,
+  "sec_total": 35.6,
+  "sec_per_item": 0.46,
+  "completion_tokens": 2028
+ }
+}

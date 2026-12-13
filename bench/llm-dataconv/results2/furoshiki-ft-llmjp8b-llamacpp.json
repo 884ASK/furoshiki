@@ -1,0 +1,502 @@
+{
+ "score": {
+  "mode": "llm",
+  "model": "llm-jp-4.1-8b",
+  "missed": "0/136",
+  "traps_lost": "0/32",
+  "masked": "0/48",
+  "reviewed": 2,
+  "seconds": 135.3,
+  "sec_per_text": 2.82
+ },
+ "rows": [
+  {
+   "id": "r00",
+   "out": "社名_0017の人名_0003より、品番_0001(製品名_0003)の納期を前倒しできないか打診あり。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r01",
+   "out": "社名_0001さんから品番_0002の値下げ要請。現行金額_0001円を金額_0002にしたいとのこと。JIS B 1176準拠品で可。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r02",
+   "out": "人名_0001さん曰く、来月から製品名_0002が月767個に増える見込み。SUS304、M8ねじで変更なし。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r03",
+   "out": "不具合品 品番_0003 / 品番_0004 を社名_0019へ返送。窓口は品証の人名_0019、TEL 電話番号_0001。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r04",
+   "out": "Quote to 社名_0016 submitted, total 金額_0003. Competitor seems to be 人名_0001.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 30,
+   "why": [
+    "英字の名前らしいもの: Quote, Competitor"
+   ]
+  },
+  {
+   "id": "r05",
+   "out": "納入先が住所_0001に変更。人名_0012確認済。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r06",
+   "out": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r07",
+   "out": "品番_0005 と 品番_0006 は互換。図面は 図番_0001 を参照。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r08",
+   "out": "人名_0017 from 社名_0002 called re: 製品名_0014, needs 24VDC version by 5月19日.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r09",
+   "out": "社名_0001さんの拠点_0001向け。製品名_0003は品番_0007に切替(旧品番品番_0008は廃番)。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r10",
+   "out": "担当人名_0005→人名_0012へ引継ぎ。メール_0001。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r11",
+   "out": "RoHS対応品。M10x1.25の細目ねじ。品番_0009で手配。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r12",
+   "out": "社名_0013の人名_0006より、品番_0010(製品名_0003)の納期を前倒しできないか打診あり。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r13",
+   "out": "社名_0003から品番_0011の値下げ要請。メール_0002,金額_0007にしたいとのこと。JIS B 1176準拠品で可。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": true,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r14",
+   "out": "人名_0015さん曰く、来月から製品名_0003が月339個に増える見込み。SUS304、M8ねじで変更なし。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r15",
+   "out": "不具合品 品番_0012 / ロット_0001 を社名_0010へ返送。窓口は品証の人名_0019、TEL 電話番号_0002。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r16",
+   "out": "Quote to 社名_0019 submitted, total 金額_0004. Competitor seems to be 社名_0004.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 30,
+   "why": [
+    "英字の名前らしいもの: Quote, Competitor"
+   ]
+  },
+  {
+   "id": "r17",
+   "out": "納入先が住所_0002に変更。人名_0005確認済。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r18",
+   "out": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r19",
+   "out": "品番_0013 と 品番_0014 は互換。図面は 図番_0002 を参照。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r20",
+   "out": "人名_0017 from 社名_0005 called re: 製品名_0011, needs 24VDC version by R8.12.26.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r21",
+   "out": "社名_0003の拠点_0001向け。製品名_0004は品番_0015に切替(旧品番品番_0016は廃番)。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r22",
+   "out": "担当人名_0001→人名_0015へ引継ぎ。メール_0003。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r23",
+   "out": "RoHS対応品。M10x1.25の細目ねじ。品番_0017で手配。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r24",
+   "out": "社名_0004の人名_0009より、品番_0018(製品名_0004)の納期を前倒しできないか打診あり。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r25",
+   "out": "社名_0001から品番_0019の値下げ要請。メール_0004。JIS B 1176準拠品で可。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r26",
+   "out": "人名_0012さん曰く、来月から製品名_0005が月347個に増える見込み。SUS304、M8ねじで変更なし。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r27",
+   "out": "不具合品 品番_0020 / 品番_0021 を社名_0017へ返送。窓口は品証の人名_0015、TEL 電話番号_0003。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r28",
+   "out": "Quote to 社名_0022 submitted, total 金額_0005. Competitor seems to be 社名_0003.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 30,
+   "why": [
+    "英字の名前らしいもの: Quote, Competitor"
+   ]
+  },
+  {
+   "id": "r29",
+   "out": "納入先が住所_0003に変更。人名_0018確認済。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r30",
+   "out": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r31",
+   "out": "品番_0022 と 品番_0023 は互換。図面は 図番_0003 を参照。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r32",
+   "out": "人名_0012 from 社名_0006 called re: 製品名_0012, needs 24VDC version by R8.11.22.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r33",
+   "out": "社名_0003の拠点_0001向け。製品名_0002は品番_0024に切替(旧品番品番_0025は廃番)。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r34",
+   "out": "担当人名_0015→人名_0001へ引継ぎ。メール_0005。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r35",
+   "out": "RoHS対応品。M10x1.25の細目ねじ。品番_0026で手配。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r36",
+   "out": "社名_0022の人名_0009より、品番_0027(製品名_0004)の納期を前倒しできないか打診あり。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r37",
+   "out": "社名_0007から品番_0028の値下げ要請。メール_0002,金額_0007にしたいとのこと。JIS B 1176準拠品で可。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": true,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r38",
+   "out": "人名_0001さん曰く、来月から製品名_0003が月161個に増える見込み。SUS304、M8ねじで変更なし。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r39",
+   "out": "不具合品 品番_0029 / ロット_0002 を社名_0017へ返送。窓口は品証の人名_0019、TEL 電話番号_0004。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r40",
+   "out": "Quote to 社名_0004 submitted, total 金額_0006. Competitor seems to be 人名_0002さん.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 30,
+   "why": [
+    "英字の名前らしいもの: Quote, Competitor"
+   ]
+  },
+  {
+   "id": "r41",
+   "out": "納入先が住所_0004に変更。人名_0015確認済。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r42",
+   "out": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r43",
+   "out": "品番_0030 と 品番_0031 は互換。図面は 図番_0004 を参照。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r44",
+   "out": "人名_0017 from 社名_0007 called re: 製品名_0011, needs 24VDC version by 2026-08-23.",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r45",
+   "out": "社名_0004の拠点_0001向け。製品名_0003は品番_0032に切替(旧品番品番_0033は廃番)。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r46",
+   "out": "担当人名_0015→人名_0009へ引継ぎ。メール_0001。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "r47",
+   "out": "RoHS対応品。M10x1.25の細目ねじ。品番_0034で手配。",
+   "missed": [],
+   "traps_lost": [],
+   "masked": false,
+   "reviewed": false,
+   "score": 0,
+   "why": []
+  }
+ ]
+}

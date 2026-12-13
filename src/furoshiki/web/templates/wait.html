@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block body %}
+{% set step = "policy" if (job and job.kind == "propose") else "result" %}{% include "steps.html" %}
+<h1>{{ "方針を作っています" if (job and job.kind == "propose") else "変換しています" }}</h1>
+<div class="card" id="job" data-name="{{ p.name }}">
+  <p id="job-msg">{{ job.msg if job else "…" }}</p>
+  <div class="bar"><div id="job-bar" style="width: {{ ((job.frac or 0) * 100) if job else 0 }}%"></div></div>
+  <p id="job-err" class="flash err" hidden></p>
+</div>
+{% endblock %}

@@ -1,0 +1,4 @@
+# LLM-jp-4.1 8B for Ollama, from the GGUF file in ./models (see README: 同梱の LLM).
+# The chat template comes from the GGUF itself. temperature 0: the same question gets the same answer.
+FROM /models/llm-jp-4.1-8b-thinking-Q4_K_M.gguf
+PARAMETER temperature 0

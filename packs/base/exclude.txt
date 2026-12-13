@@ -1,0 +1,9 @@
+# 伏せてはいけない言葉（1行に1つ）。先頭が re: の行は正規表現。
+# 通貨・単位
+JPY
+USD
+EUR
+pcs
+re:^\d+(?:\.\d+)?\s?(?:mm|cm|m|kg|g|t|L|ml|個|本|枚|台|式|箱|セット|kW|W|V|A|Hz|℃|%)$
+# 一般の略語
+re:^(?:FAX|TEL|E-?mail|PDF|CSV|Excel|OK|NG|N/A|TBD|ASAP|FYI)$

@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block title %}方針 {{ p.name }} - furoshiki{% endblock %}
+{% block body %}
+{% set step = "policy" %}{% include "steps.html" %}
+<h1>変換の方針</h1>
+{% if unsure %}<p class="lead"><span class="pill warn">仮</span> の {{ unsure }} 列は決めきれず、伏せる側にしています。</p>{% endif %}
+
+<form method="post" action="/p/{{ p.name }}/policy" id="policy">
+<input type="hidden" name="then" value="run" id="then">
+
+{% if looks %}
+<section class="card">
+  <h2>変換後の見た目</h2>
+  <input type="hidden" name="realistic_shown" value="1">
+  <table class="list looks">
+    <thead><tr><th>情報</th><th>元</th><th>ラベル</th><th>本物らしい値</th></tr></thead>
+    <tbody>
+    {% for x in looks %}
+    <tr data-kind="{{ x.kind }}">
+      <td><b>{{ x.kind }}</b></td>
+      <td class="dim">{{ x.original|truncate(24, True, "…") }}</td>
+      <td><label class="check"><input type="radio" name="real|{{ x.kind }}" value="" {{ '' if x.on else 'checked' }}> <code>{{ x.label }}</code></label></td>
+      <td><label class="check"><input type="radio" name="real|{{ x.kind }}" value="1" {{ 'checked' if x.on else '' }}> <code>{{ x.fake }}</code></label></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+
+<section class="card">
+  <h2>備考などの文章</h2>
+  <select name="freetext_mode">
+  {% for k, v in modes.items() %}<option value="{{ k }}" {{ 'selected' if pol.freetext.mode == k else '' }} {{ 'disabled' if k == 'llm' and not llm_on else '' }}>{{ v }}</option>{% endfor %}
+  </select>
+</section>
+
+{% if pol.key_candidates %}
+<section class="card">
+  <h2>ファイルをつなぐ列</h2>
+  {% for cand in pol.key_candidates %}
+  {% set is_key = (pol.files|selectattr("match", "equalto", cand.columns[0].table)|first).columns[cand.columns[0].column].method == "key" %}
+  <label class="check"><input type="checkbox" name="cand{{ loop.index0 }}" value="1" {{ 'checked' if is_key else '' }}>
+    <b>{{ cand.name }}</b><input type="hidden" name="candname{{ loop.index0 }}" value="{{ cand.name }}">
+    <span class="dim small">{% for m in cand.columns %}{{ m.table }} の「{{ m.column }}」{{ '、' if not loop.last }}{% endfor %}</span></label>
+  {% endfor %}
+</section>
+{% endif %}
+
+<div class="row-between">
+  <h2>列ごとの方針</h2>
+  <label class="check toggle"><input type="checkbox" id="edit"> 細かく直す</label>
+</div>
+{% for f in pol.files %}{% set fi = loop.index0 %}
+<section class="card wide">
+  <h3>{{ f.match }}</h3>
+  <table class="policy">
+    <thead><tr><th>列</th><th>元</th><th></th><th>変換後</th><th class="edit-only">何の情報か</th><th class="edit-only">変換のしかた</th><th class="edit-only">詳しく</th><th>判断</th></tr></thead>
+    <tbody>
+    {% for col, c in f.columns.items() %}{% set key = "f" ~ fi ~ "|" ~ col ~ "|" %}{% set pv = previews[(f.match, col)] %}
+    <tr data-method="{{ c.method }}" data-kind="{{ c.kind }}">
+      <td class="colname">{{ col }}<br><span class="dim small">{{ c.kind }}</span></td>
+      <td class="samples">{% for s in (samples.get(f.match, {}).get(col) or [])[:3] %}<span>{{ s|truncate(24, True, "…") }}</span>{% endfor %}</td>
+      <td class="arrow">→</td>
+      <td class="after">{% if pv.label %}<code class="as-label">{{ pv.label }}</code>{% if pv.fake %}<code class="as-fake">{{ pv.fake }}</code>{% endif %}
+          {% else %}<span>{{ pv.text|truncate(40, True, "…") }}</span>{% endif %}</td>
+      <td class="edit-only"><select name="{{ key }}kind">{% for k in kinds %}<option {{ 'selected' if c.kind == k else '' }}>{{ k }}</option>{% endfor %}
+          {% if c.kind not in kinds %}<option selected>{{ c.kind }}</option>{% endif %}</select></td>
+      <td class="edit-only"><select name="{{ key }}method" class="method">{% for k, v in methods.items() %}<option value="{{ k }}" {{ 'selected' if c.method == k else '' }}>{{ v }}</option>{% endfor %}</select></td>
+      <td class="edit-only detail">
+        <span class="for-compute">＝ <input name="{{ key }}formula" value="{{ c.formula or '' }}" placeholder="数量 * 単価"></span>
+        <span class="for-monotone">組：<input name="{{ key }}link" value="{{ c.link or '' }}" class="short"></span>
+        <span class="for-key">キー：<input name="{{ key }}key" value="{{ c.key or '' }}" class="short"></span>
+        <span class="for-date_shift">{{ c.format or '' }} <label class="check"><input type="checkbox" name="{{ key }}jitter" value="1" {{ 'checked' if c.jitter else '' }}> 値ごとにも少しずらす</label>
+          <input type="hidden" name="{{ key }}format" value="{{ c.format or '' }}"></span>
+      </td>
+      <td class="why">{% if c.by != 'program' %}<span class="pill {{ {'llm':'llm','default':'warn','person':'person'}.get(c.by, '') }}">{{ {'llm':'LLM','default':'仮','person':'人'}.get(c.by, c.by) }}</span>{% endif %}
+        <span class="edit-only">{{ c.why }}</span></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endfor %}
+
+<div class="sticky-save">
+  <button class="primary big">OK</button>
+  <button type="submit" onclick="document.getElementById('then').value=''">保存</button>
+</div>
+</form>
+
+<details class="more">
+  <summary>そのほか</summary>
+  <p class="small"><a href="/p/{{ p.name }}/policy.yaml">policy.yaml を見る</a></p>
+  <form method="post" action="/p/{{ p.name }}/propose"><button>方針を作り直す</button></form>
+</details>
+{% endblock %}

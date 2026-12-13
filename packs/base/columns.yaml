@@ -1,0 +1,34 @@
+# 列名の手がかり。列名（NFKC・小文字にしたもの）に words のどれかが含まれれば、その分類の候補にする。
+# 明らかなものはここで決め、迷うものだけ LLM に聞く。
+- kind: メール
+  words: [mail, メール, e-mail]
+- kind: 電話番号
+  words: [tel, phone, 電話, fax, 携帯]
+- kind: 郵便番号
+  words: [郵便番号, 郵便, zip, postal, 〒]
+- kind: 住所
+  words: [住所, 所在地, address, 送り先, 納入先住所]
+- kind: 人名
+  words: [担当者, 氏名, 名前, 作成者, 承認者, 検査員, 作業者, 営業担当, person, name of, contact, 担当]
+- kind: 社名
+  words: [得意先, 取引先, 顧客, 会社名, 社名, 仕入先, 発注先, 納入先, 客先, customer, supplier, vendor, client, company]
+- kind: 日付
+  words: [日付, 年月日, 日時, 受注日, 発注日, 納期, 出荷日, 検査日, date, due, 訪問日, '日$', 期限]
+- kind: 金額
+  words: [金額, 売上, 原価, 粗利, 利益, 合計, 小計, 税, 見込, amount, total, price, cost, sales]
+- kind: 単価
+  words: [単価, unit price, '@']
+- kind: 数量
+  words: [数量, 員数, 個数, qty, quantity, 数]
+- kind: 自由記述
+  words: [備考, メモ, 摘要, コメント, 特記, 内容, 件名, 題目, 用件, note, remark, memo, comment, subject]
+- kind: 番号
+  words: [番号, 伝票番号, 注文番号, 受注番号, 発注番号, 見積番号, コード, code, 'no.', 'no$', 'id$', 伝票]
+- kind: 区分
+  words: [区分, 種別, 判定, ランク, 状態, ステータス, 分類, status, rank, category, type]
+- kind: 部署
+  words: [部署, 部門, 所属, department, dept]
+- kind: 単位
+  words: [単位, unit]
+- kind: 通貨
+  words: [通貨, currency]

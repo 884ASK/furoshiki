@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block body %}
+{% set step = "data" %}{% set p = none %}{% include "steps.html" %}
+
+<section class="card start">
+  <form method="post" action="/upload" enctype="multipart/form-data" class="drop" id="drop">
+    <input type="file" name="files" multiple accept=".csv,.tsv,.txt,.xlsx,.xlsm" id="file">
+    <span>ファイルをドラッグ、またはクリックして選ぶ<br><span class="small dim">CSV・TSV・Excel</span></span>
+  </form>
+
+  <form method="post" action="/start">
+  {% if files %}
+    <table class="list files">
+      <tbody>
+      {% for f in files %}
+        <tr><td><input type="checkbox" name="inputs" value="{{ f.name }}" id="in{{ loop.index }}" {{ 'checked' if (not fresh) or f.name in fresh else '' }}></td>
+            <td><label for="in{{ loop.index }}">{{ f.name }}</label>{% if f.name in fresh %} <span class="pill ok">いま置いた</span>{% endif %}</td>
+            <td class="num dim">{{ "{:,.0f}".format(f.size / 1024) }} KB</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <div class="go">
+      <button class="primary big">変換する</button>
+    </div>
+  {% endif %}
+  </form>
+</section>
+
+{% if projects %}
+<section>
+<h2>変換履歴</h2>
+<table class="list">
+  <thead><tr><th>名前</th><th>ファイル</th><th>状態</th></tr></thead>
+  <tbody>
+  {% for x in projects %}
+  <tr><td><a href="/p/{{ x.name }}">{{ x.name }}</a></td>
+      <td class="small">{{ x.inputs[:3]|join("、") }}{% if x.inputs|length > 3 %} ほか {{ x.inputs|length - 3 }}{% endif %}</td>
+      <td><span class="pill {{ 'ok' if x.state == '出力済み' else '' }}">{{ x.state }}</span></td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</section>
+{% endif %}
+{% endblock %}

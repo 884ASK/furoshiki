@@ -1,0 +1,57 @@
+{"id": "c00", "column": "Supplier", "samples": ["MARUEI PLASTICS", "有限会社山岡製作所", "丸栄樹脂㈱", "丸栄樹脂㈱", "株式会社三葉精機", "丸栄樹脂株式会社", "株式会社三葉精機", "東和金属工業㈱"], "category": "取引先名"}
+{"id": "c01", "column": "得意先", "samples": ["北辰ロジテック株式会社", "三葉精機(株)", "北辰ロジテック株式会社", "Hokushin Logitech Corp.", "Mitsuba Seiki Co., Ltd.", "株式会社ミナト電装", "TOWA METAL IND. CO., LTD.", "北辰ロジテック㈱"], "category": "取引先名"}
+{"id": "c02", "column": "相手先名称", "samples": ["TOWA METAL IND. CO., LTD.", "TOWA METAL IND. CO., LTD.", "株式会社三葉精機", "(株)三葉精機", "Mitsuba Seiki Co., Ltd.", "(株)ミナト電装", "Hokushin Logitech Corp.", "TOWA METAL IND. CO., LTD."], "category": "取引先名"}
+{"id": "c03", "column": "col_A", "samples": ["㈱三葉精機", "北辰ロジテック株式会社", "東和金属工業㈱", "丸栄樹脂㈱", "丸栄樹脂株式会社", "Hokushin Logitech Corp.", "MINATO DENSO INC.", "(株)ミナト電装"], "category": "取引先名"}
+{"id": "c04", "column": "担当", "samples": ["Koji Tamura", "佐々木健太", "タカハシ ミサキ", "小林誠", "佐々木健太", "タカハシ ミサキ", "田村浩二", "M. Kobayashi"], "category": "人名"}
+{"id": "c05", "column": "Created By", "samples": ["Koji Tamura", "佐々木健太", "佐々木健太", "小林誠", "K. Sasaki", "Koji Tamura", "M. Kobayashi", "M. Takahashi"], "category": "人名"}
+{"id": "c06", "column": "承認者", "samples": ["中野由紀", "中野由紀", "藤原直子", "田村浩二", "小林誠", "藤原直子", "M. Takahashi", "藤原直子"], "category": "人名"}
+{"id": "c07", "column": "F7", "samples": ["N. Fujiwara", "中野由紀", "中野由紀", "佐々木健太", "K. Sasaki", "田村浩二", "N. Fujiwara", "Koji Tamura"], "category": "人名"}
+{"id": "c08", "column": "品名", "samples": ["Rubber Mount Type-B", "Hydraulic Cylinder HC-40 Kit", "Solenoid Valve 24VDC", "Hex Socket Bolt M8x25 SUS304", "防振ゴムマウント", "Deep Groove Ball Bearing", "ステンレスフランジ", "Hydraulic Cylinder HC-40 Kit"], "category": "製品名"}
+{"id": "c09", "column": "Description", "samples": ["Linear Guide Block LGB-25", "精密ベアリングユニット", "ステンレスフランジ", "樹脂ギアボックス", "Hex Socket Bolt M8x25 SUS304", "Deep Groove Ball Bearing", "Timing Pulley 3M-20T", "Rubber Mount Type-B"], "category": "製品名"}
+{"id": "c10", "column": "Item Name", "samples": ["Solenoid Valve 24VDC", "Solenoid Valve 24VDC", "精密ベアリングユニット", "防振ゴムマウント", "樹脂ギアボックス", "Hydraulic Cylinder HC-40 Kit", "Hydraulic Cylinder HC-40 Kit", "樹脂ギアボックス"], "category": "製品名"}
+{"id": "c11", "column": "名称", "samples": ["Linear Guide Block LGB-25", "油圧シリンダ", "精密ベアリングユニット", "防振ゴムマウント", "リニアガイドブロック", "Hex Socket Bolt M8x25 SUS304", "樹脂ギアボックス", "油圧シリンダ"], "category": "製品名"}
+{"id": "c12", "column": "品番", "samples": ["FK-5892-C", "P/N 275-89290", "SM-4009-X", "SCK521CR", "P/N 025-51716", "SV-0966-V", "WC-1114-P", "P/N 697-77818"], "category": "品番"}
+{"id": "c13", "column": "P/N", "samples": ["KW-1703-Z", "SWY740MK", "Y93T-2577-H564", "6336-3953", "E75B-1421-R743", "NX8759/7", "P/N 104-90495", "XVA-26R-GA"], "category": "品番"}
+{"id": "c14", "column": "Part No.", "samples": ["HEB-17D-XU", "P/N 133-74207", "FH-4588-T", "N31P-6277-G068", "P/N 753-11336", "KUL405TC", "RL-8647-A", "1602-8527"], "category": "品番"}
+{"id": "c15", "column": "型式", "samples": ["T87S-9137-T848", "T88J-4693-K288", "VSG-68D-TA", "AU0868/9", "SCZ218RP", "JH7725/6", "ＴＬ－１３６９", "JE-0032-H"], "category": "品番"}
+{"id": "c16", "column": "CODE", "samples": ["YK-5539-S", "SVD894ZG", "AN6892/8", "8383-8992", "5259-5333", "EHE146DP", "UZ2360/1", "9551-8583"], "category": "品番"}
+{"id": "c17", "column": "col_C", "samples": ["SDA089TV", "ＥＧ－２１３２", "K19B-2711-L676", "P/N 639-50032", "RM5639/2", "TAL169WG", "P/N 441-26258", "P/N 626-32154"], "category": "品番"}
+{"id": "c18", "column": "部品ｺｰﾄﾞ", "samples": ["ＤＡ－５９０３", "YKL-36V-FU", "NTS316VA", "WDH476TB", "6014-4458", "TV1718/9", "NF-6727-U", "PS-6486-W"], "category": "品番"}
+{"id": "c19", "column": "図番", "samples": ["DWG-2023-5847 Rev.C", "DWG-2023-4003 Rev.A", "DWG-2021-6605 Rev.D", "DWG-2019-9513 Rev.D", "DWG-2026-4308 Rev.A", "DWG-2026-2391 Rev.A", "DWG-2025-7130 Rev.C", "DWG-2021-1572 Rev.D"], "category": "図番"}
+{"id": "c20", "column": "Drawing", "samples": ["DWG-2026-9496 Rev.C", "DWG-2021-4237 Rev.A", "DWG-2023-8954 Rev.C", "DWG-2022-4333 Rev.B", "DWG-2019-0044 Rev.D", "DWG-2019-9013 Rev.C", "DWG-2020-1283 Rev.C", "DWG-2026-7535 Rev.C"], "category": "図番"}
+{"id": "c21", "column": "col_D", "samples": ["DWG-2026-2117 Rev.B", "DWG-2026-6462 Rev.C", "DWG-2021-9548 Rev.B", "DWG-2025-5917 Rev.C", "DWG-2020-8169 Rev.D", "DWG-2026-4014 Rev.B", "DWG-2020-4754 Rev.B", "DWG-2022-5551 Rev.C"], "category": "図番"}
+{"id": "c22", "column": "ロットNo", "samples": ["S/N CM5056963", "LOT956829", "L14D5102", "LOT555277", "L25G6684", "LOT097051", "S/N NB3268840", "S/N JT2948802"], "category": "ロット・製造番号"}
+{"id": "c23", "column": "Serial", "samples": ["S/N CV8840363", "S/N CU4715121", "S/N GW2468456", "LOT143361", "L30F1661", "L98A4535", "LOT192484", "S/N HV8881842"], "category": "ロット・製造番号"}
+{"id": "c24", "column": "製番", "samples": ["S/N UC7062246", "S/N FL8243950", "S/N SR6619185", "L49P6954", "LOT183846", "L40L2177", "S/N SA2838330", "L57P1234"], "category": "ロット・製造番号"}
+{"id": "c25", "column": "単価", "samples": ["15800", "0.85", "12.50", "0.85", "0.85", "1,280", "¥3,600", "1,280"], "category": "単価"}
+{"id": "c26", "column": "Unit Price", "samples": ["15800", "1,280", "¥3,600", "1,280", "15800", "15800", "12.50", "980"], "category": "単価"}
+{"id": "c27", "column": "@", "samples": ["12.50", "980", "0.85", "12.50", "0.85", "12.50", "12.50", "0.85"], "category": "単価"}
+{"id": "c28", "column": "U/P", "samples": ["0.85", "¥3,600", "0.85", "¥3,600", "980", "0.85", "12.50", "1,280"], "category": "単価"}
+{"id": "c29", "column": "数量", "samples": ["584", "1548", "389", "504", "368", "572", "1504", "1123"], "category": "数量"}
+{"id": "c30", "column": "Qty", "samples": ["60", "382", "1619", "1838", "309", "1839", "69", "1274"], "category": "数量"}
+{"id": "c31", "column": "入数", "samples": ["946", "1877", "1538", "1198", "788", "6", "1904", "1826"], "category": "数量"}
+{"id": "c32", "column": "単位", "samples": ["本", "pcs", "個", "pcs", "kg", "EA", "SET", "SET"], "category": "単位"}
+{"id": "c33", "column": "UOM", "samples": ["EA", "本", "pcs", "kg", "SET", "kg", "EA", "EA"], "category": "単位"}
+{"id": "c34", "column": "金額", "samples": ["¥188,000", "184600", "722600", "¥510,000", "363,400", "87000", "¥165,000", "813800"], "category": "金額"}
+{"id": "c35", "column": "Amount", "samples": ["724600", "51,600", "891,000", "89,400", "861900", "¥675,000", "282,100", "¥717,000"], "category": "金額"}
+{"id": "c36", "column": "小計", "samples": ["101100", "765,800", "¥511,000", "237800", "855,700", "672,500", "489300", "¥706,000"], "category": "金額"}
+{"id": "c37", "column": "col_K", "samples": ["377,600", "396,900", "597300", "66000", "¥591,000", "758900", "350,500", "353,800"], "category": "金額"}
+{"id": "c38", "column": "通貨", "samples": ["USD", "USD", "円", "USD", "円", "USD", "円", "EUR"], "category": "通貨"}
+{"id": "c39", "column": "CUR", "samples": ["円", "円", "円", "USD", "円", "USD", "円", "円"], "category": "通貨"}
+{"id": "c40", "column": "納期", "samples": ["2026-12-09", "R8.10.21", "2026-01-05", "2026/12/27", "1月10日", "2026-08-02", "2026-05-14", "8月22日"], "category": "日付"}
+{"id": "c41", "column": "Order Date", "samples": ["7月5日", "2026-06-08", "R8.11.16", "2026/11/22", "7月4日", "R8.6.10", "2026-07-07", "R8.7.26"], "category": "日付"}
+{"id": "c42", "column": "col_B", "samples": ["R8.12.1", "10月10日", "R8.1.2", "11月16日", "2026/10/11", "R8.7.20", "2026-08-15", "2026-05-10"], "category": "日付"}
+{"id": "c43", "column": "住所", "samples": ["静岡県浜松市栄2丁目9-8", "静岡県浜松市港町1丁目30-18", "新潟県燕市本町2丁目18-16", "愛知県豊田市港町5丁目29-11", "大阪府東大阪市栄1丁目29-1", "大阪府東大阪市港町2丁目23-13", "静岡県浜松市本町2丁目6-11", "新潟県燕市港町3丁目12-14"], "category": "住所"}
+{"id": "c44", "column": "Ship To", "samples": ["大阪府東大阪市栄5丁目16-8", "静岡県浜松市栄3丁目23-6", "静岡県浜松市本町1丁目27-4", "大阪府東大阪市本町4丁目17-16", "愛知県豊田市本町5丁目28-14", "新潟県燕市本町3丁目9-13", "新潟県燕市栄3丁目12-11", "静岡県浜松市栄2丁目27-19"], "category": "住所"}
+{"id": "c45", "column": "TEL", "samples": ["0294223694", "0202103458", "059-4748-4664", "044-415-5426", "0257236706", "0379020281", "+81-88-1766-4900", "021-3822-6302"], "category": "電話番号"}
+{"id": "c46", "column": "連絡先", "samples": ["0432512255", "0251919567", "070-265-3426", "+81-8-9052-8754", "082-5227-4085", "0857380637", "010-9099-2076", "014-3487-9720"], "category": "電話番号"}
+{"id": "c47", "column": "E-mail", "samples": ["m-takahashi@hokushin-lt.co.jp", "k.sasaki@hokushin-lt.co.jp", "tamura@hokushin-lt.co.jp", "tamura@towa-metal.co.jp", "k.sasaki@mitsuba-seiki.co.jp", "m-takahashi@hokushin-lt.co.jp", "tamura@minato-denso.co.jp", "m-takahashi@towa-metal.co.jp"], "category": "メール"}
+{"id": "c48", "column": "連絡先2", "samples": ["k.sasaki@hokushin-lt.co.jp", "info@hokushin-lt.co.jp", "order@minato-denso.co.jp", "tamura@minato-denso.co.jp", "m-takahashi@mitsuba-seiki.co.jp", "k.sasaki@hokushin-lt.co.jp", "order@minato-denso.co.jp", "m-takahashi@minato-denso.co.jp"], "category": "メール"}
+{"id": "c49", "column": "区分", "samples": ["02", "A", "C", "A", "C", "A", "Z9", "Z9"], "category": "区分コード"}
+{"id": "c50", "column": "Type", "samples": ["01", "B", "01", "01", "B", "Z9", "01", "02"], "category": "区分コード"}
+{"id": "c51", "column": "税区分", "samples": ["B", "01", "Z9", "A", "C", "01", "C", "C"], "category": "区分コード"}
+{"id": "c52", "column": "No.", "samples": ["240598", "240451", "240674", "240977", "240274", "240299", "240677", "240711"], "category": "社内連番"}
+{"id": "c53", "column": "伝票No", "samples": ["240012", "240688", "240625", "240250", "240015", "240421", "240383", "240135"], "category": "社内連番"}
+{"id": "c54", "column": "備考", "samples": ["検査成績書添付", "Same as last lot", "木箱梱包", "図面改訂B版で手配", "図面改訂B版で手配", "木箱梱包", "木箱梱包", "納期厳守"], "category": "自由記述"}
+{"id": "c55", "column": "Remarks", "samples": ["Same as last lot", "Same as last lot", "Same as last lot", "検査成績書添付", "納期厳守", "検査成績書添付", "Rush order", "納期厳守"], "category": "自由記述"}
+{"id": "c56", "column": "摘要", "samples": ["図面改訂B版で手配", "前回同仕様", "納期厳守", "Same as last lot", "木箱梱包", "納期厳守", "木箱梱包", "納期厳守"], "category": "自由記述"}

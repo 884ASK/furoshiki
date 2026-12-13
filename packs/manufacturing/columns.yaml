@@ -1,0 +1,20 @@
+- kind: 品番
+  words: [品番, 品目コード, 品目番号, 部品番号, 型式, 型番, part no, 'part no.', part number, p/n, item code, 子品番, 親品番]
+- kind: 図番
+  words: [図番, 図面番号, drawing, dwg]
+- kind: ロット・製造番号
+  words: [ロット, lot, シリアル, serial, s/n, 製番, 製造番号, シリアル番号, ロット番号]
+- kind: 製品名
+  words: [品名, 部品名, 製品名, 品目名, description, part name, item name]
+- kind: 測定値
+  words: [測定, 実測, 計測, measured, 寸法, 外径, 内径, 長さ, 厚み, 硬度, 抵抗, トルク]
+- kind: 規格値
+  words: [上限, 下限, 公差, usl, lsl, upper, lower, 規格値, 規格上限, 規格下限]
+- kind: 設備
+  words: [設備, 機械, 号機, ライン, machine, equipment, line]
+- kind: 拠点
+  words: [工場, 拠点, 事業所, plant, factory, site]
+- kind: 材質
+  words: [材質, 材料, material]
+- kind: 区分
+  words: [工程名, 工程]

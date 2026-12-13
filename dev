@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Run a command inside the dev image with the repo mounted, e.g. ./dev pytest -q
+# Uses the host network so a local LLM on 127.0.0.1 is reachable during development.
+set -euo pipefail
+cd "$(dirname "$0")"
+exec docker run --rm -i -u "$(id -u):$(id -g)" --network host -e HOME=/tmp \
+  -v "$PWD":/app -w /app furoshiki-dev "$@"

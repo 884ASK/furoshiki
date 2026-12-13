@@ -1,0 +1,1538 @@
+{
+ "label": "llmjp8b-raw",
+ "variant": "raw",
+ "A": [
+  {
+   "id": "c00",
+   "column": "Supplier",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "sec": 2.49
+  },
+  {
+   "id": "c01",
+   "column": "得意先",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "sec": 1.77
+  },
+  {
+   "id": "c02",
+   "column": "相手先名称",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "sec": 2.8
+  },
+  {
+   "id": "c03",
+   "column": "col_A",
+   "gold": "取引先名",
+   "got": "取引先名",
+   "ok": true,
+   "sec": 2.61
+  },
+  {
+   "id": "c04",
+   "column": "担当",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "sec": 3.06
+  },
+  {
+   "id": "c05",
+   "column": "Created By",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "sec": 1.72
+  },
+  {
+   "id": "c06",
+   "column": "承認者",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "sec": 2.2
+  },
+  {
+   "id": "c07",
+   "column": "F7",
+   "gold": "人名",
+   "got": "人名",
+   "ok": true,
+   "sec": 2.83
+  },
+  {
+   "id": "c08",
+   "column": "品名",
+   "gold": "製品名",
+   "got": "製品名",
+   "ok": true,
+   "sec": 2.22
+  },
+  {
+   "id": "c09",
+   "column": "Description",
+   "gold": "製品名",
+   "got": "製品名",
+   "ok": true,
+   "sec": 2.96
+  },
+  {
+   "id": "c10",
+   "column": "Item Name",
+   "gold": "製品名",
+   "got": "製品名",
+   "ok": true,
+   "sec": 2.07
+  },
+  {
+   "id": "c11",
+   "column": "名称",
+   "gold": "製品名",
+   "got": "製品名",
+   "ok": true,
+   "sec": 2.25
+  },
+  {
+   "id": "c12",
+   "column": "品番",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "sec": 1.97
+  },
+  {
+   "id": "c13",
+   "column": "P/N",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "sec": 2.78
+  },
+  {
+   "id": "c14",
+   "column": "Part No.",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "sec": 1.68
+  },
+  {
+   "id": "c15",
+   "column": "型式",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "sec": 3.78
+  },
+  {
+   "id": "c16",
+   "column": "CODE",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "sec": 3.24
+  },
+  {
+   "id": "c17",
+   "column": "col_C",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "sec": 3.44
+  },
+  {
+   "id": "c18",
+   "column": "部品ｺｰﾄﾞ",
+   "gold": "品番",
+   "got": "品番",
+   "ok": true,
+   "sec": 3.06
+  },
+  {
+   "id": "c19",
+   "column": "図番",
+   "gold": "図番",
+   "got": "図番",
+   "ok": true,
+   "sec": 1.41
+  },
+  {
+   "id": "c20",
+   "column": "Drawing",
+   "gold": "図番",
+   "got": "図番",
+   "ok": true,
+   "sec": 1.43
+  },
+  {
+   "id": "c21",
+   "column": "col_D",
+   "gold": "図番",
+   "got": "図番",
+   "ok": true,
+   "sec": 1.49
+  },
+  {
+   "id": "c22",
+   "column": "ロットNo",
+   "gold": "ロット・製造番号",
+   "got": "ロット・製造番号",
+   "ok": true,
+   "sec": 2.47
+  },
+  {
+   "id": "c23",
+   "column": "Serial",
+   "gold": "ロット・製造番号",
+   "got": "品番",
+   "ok": false,
+   "sec": 5.76
+  },
+  {
+   "id": "c24",
+   "column": "製番",
+   "gold": "ロット・製造番号",
+   "got": "ロット・製造番号",
+   "ok": true,
+   "sec": 2.48
+  },
+  {
+   "id": "c25",
+   "column": "単価",
+   "gold": "単価",
+   "got": "単価",
+   "ok": true,
+   "sec": 1.41
+  },
+  {
+   "id": "c26",
+   "column": "Unit Price",
+   "gold": "単価",
+   "got": "単価",
+   "ok": true,
+   "sec": 3.03
+  },
+  {
+   "id": "c27",
+   "column": "@",
+   "gold": "単価",
+   "got": "単価",
+   "ok": true,
+   "sec": 4.86
+  },
+  {
+   "id": "c28",
+   "column": "U/P",
+   "gold": "単価",
+   "got": "単価",
+   "ok": true,
+   "sec": 6.4
+  },
+  {
+   "id": "c29",
+   "column": "数量",
+   "gold": "数量",
+   "got": "数量",
+   "ok": true,
+   "sec": 1.68
+  },
+  {
+   "id": "c30",
+   "column": "Qty",
+   "gold": "数量",
+   "got": "数量",
+   "ok": true,
+   "sec": 2.46
+  },
+  {
+   "id": "c31",
+   "column": "入数",
+   "gold": "数量",
+   "got": "数量",
+   "ok": true,
+   "sec": 3.6
+  },
+  {
+   "id": "c32",
+   "column": "単位",
+   "gold": "単位",
+   "got": "単位",
+   "ok": true,
+   "sec": 2.67
+  },
+  {
+   "id": "c33",
+   "column": "UOM",
+   "gold": "単位",
+   "got": "単位",
+   "ok": true,
+   "sec": 3.12
+  },
+  {
+   "id": "c34",
+   "column": "金額",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "sec": 3.17
+  },
+  {
+   "id": "c35",
+   "column": "Amount",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "sec": 3.13
+  },
+  {
+   "id": "c36",
+   "column": "小計",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "sec": 2.89
+  },
+  {
+   "id": "c37",
+   "column": "col_K",
+   "gold": "金額",
+   "got": "金額",
+   "ok": true,
+   "sec": 3.33
+  },
+  {
+   "id": "c38",
+   "column": "通貨",
+   "gold": "通貨",
+   "got": "通貨",
+   "ok": true,
+   "sec": 2.43
+  },
+  {
+   "id": "c39",
+   "column": "CUR",
+   "gold": "通貨",
+   "got": "通貨",
+   "ok": true,
+   "sec": 2.32
+  },
+  {
+   "id": "c40",
+   "column": "納期",
+   "gold": "日付",
+   "got": "日付",
+   "ok": true,
+   "sec": 2.82
+  },
+  {
+   "id": "c41",
+   "column": "Order Date",
+   "gold": "日付",
+   "got": "日付",
+   "ok": true,
+   "sec": 3.51
+  },
+  {
+   "id": "c42",
+   "column": "col_B",
+   "gold": "日付",
+   "got": "品番",
+   "ok": false,
+   "sec": 5.8
+  },
+  {
+   "id": "c43",
+   "column": "住所",
+   "gold": "住所",
+   "got": "住所",
+   "ok": true,
+   "sec": 0.85
+  },
+  {
+   "id": "c44",
+   "column": "Ship To",
+   "gold": "住所",
+   "got": "住所",
+   "ok": true,
+   "sec": 1.87
+  },
+  {
+   "id": "c45",
+   "column": "TEL",
+   "gold": "電話番号",
+   "got": "電話番号",
+   "ok": true,
+   "sec": 1.57
+  },
+  {
+   "id": "c46",
+   "column": "連絡先",
+   "gold": "電話番号",
+   "got": "電話番号",
+   "ok": true,
+   "sec": 2.43
+  },
+  {
+   "id": "c47",
+   "column": "E-mail",
+   "gold": "メール",
+   "got": "メール",
+   "ok": true,
+   "sec": 0.91
+  },
+  {
+   "id": "c48",
+   "column": "連絡先2",
+   "gold": "メール",
+   "got": "メール",
+   "ok": true,
+   "sec": 1.04
+  },
+  {
+   "id": "c49",
+   "column": "区分",
+   "gold": "区分コード",
+   "got": "区分コード",
+   "ok": true,
+   "sec": 2.56
+  },
+  {
+   "id": "c50",
+   "column": "Type",
+   "gold": "区分コード",
+   "got": "区分コード",
+   "ok": true,
+   "sec": 5.63
+  },
+  {
+   "id": "c51",
+   "column": "税区分",
+   "gold": "区分コード",
+   "got": "区分コード",
+   "ok": true,
+   "sec": 2.77
+  },
+  {
+   "id": "c52",
+   "column": "No.",
+   "gold": "社内連番",
+   "got": "社内連番",
+   "ok": true,
+   "sec": 3.41
+  },
+  {
+   "id": "c53",
+   "column": "伝票No",
+   "gold": "社内連番",
+   "got": "社内連番",
+   "ok": true,
+   "sec": 2.18
+  },
+  {
+   "id": "c54",
+   "column": "備考",
+   "gold": "自由記述",
+   "got": "自由記述",
+   "ok": true,
+   "sec": 2.7
+  },
+  {
+   "id": "c55",
+   "column": "Remarks",
+   "gold": "自由記述",
+   "got": "自由記述",
+   "ok": true,
+   "sec": 4.56
+  },
+  {
+   "id": "c56",
+   "column": "摘要",
+   "gold": "自由記述",
+   "got": "自由記述",
+   "ok": true,
+   "sec": 3.11
+  }
+ ],
+ "B": [
+  {
+   "id": "r00",
+   "text": "大和プレス工業株式会社のササキ ケンタより、HA-6638-Z（ステンレスフランジ）の納期を前倒しできないか打診あり。",
+   "sec": 6.03,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r01",
+   "text": "三葉さんからＫＵ－０６６４の値下げ要請。現行@3600円を1,150円にしたいとのこと。JIS B 1176準拠品で可。",
+   "sec": 6.68,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "三葉さん",
+     "3600円",
+     "1,150円"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r02",
+   "text": "佐々木さん曰く、来月から精密ベアリングユニットが月767個に増える見込み。SUS304、M8ねじで変更なし。",
+   "sec": 6.71,
+   "llm": {
+    "missed": [],
+    "extra": [
+     "M8ねじ"
+    ],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "佐々木"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [
+     "M8ねじ"
+    ],
+    "traps": []
+   }
+  },
+  {
+   "id": "r03",
+   "text": "不具合品 P/N 690-41463 / L28S5727 をYAMATO PRESSへ返送。窓口は品証の藤原直子、TEL 0551494135。",
+   "sec": 9.88,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "L28S5727"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r04",
+   "text": "Quote to KANETA KOGYO submitted, total JPY 8,078,000. Competitor seems to be 三葉.",
+   "sec": 6.76,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "JPY 8,078,000",
+     "三葉"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r05",
+   "text": "納入先が愛知県豊田市本町4丁目2-13に変更。中野確認済。",
+   "sec": 4.05,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "愛知県豊田市本町4丁目2-13",
+     "中野"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r06",
+   "text": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "sec": 4.09,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": [
+     "UPS"
+    ]
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r07",
+   "text": "L38V-6254-X105 と ＵＤ－７８６０ は互換。図面は DWG-2026-6479 Rev.D を参照。",
+   "sec": 6.76,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r08",
+   "text": "M. Kobayashi from 山岡 called re: Rubber Mount Type-B, needs 24VDC version by 5月19日.",
+   "sec": 4.31,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "山岡"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r09",
+   "text": "三葉さんの豊田工場向け。ステンレスフランジはXBZ-07B-PDに切替（旧品番ＧＪ－０８１０は廃番）。",
+   "sec": 6.95,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "三葉さん"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r10",
+   "text": "担当高橋→中野へ引継ぎ。メールはtamura@towa-metal.co.jp宛。",
+   "sec": 4.62,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "高橋",
+     "中野"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r11",
+   "text": "RoHS対応品。M10x1.25の細目ねじ。XAG407BZで手配。",
+   "sec": 3.18,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r12",
+   "text": "Hokushin Logitech Corp.の高橋美咲より、AM-4692-J（ステンレスフランジ）の納期を前倒しできないか打診あり。",
+   "sec": 5.19,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r13",
+   "text": "丸栄からHKL288DXの値下げ要請。現行@12.50ドルを1,150円にしたいとのこと。JIS B 1176準拠品で可。",
+   "sec": 11.81,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": [
+     "JIS B 1176"
+    ]
+   },
+   "rules": {
+    "missed": [
+     "丸栄",
+     "1,150円"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r14",
+   "text": "小林さん曰く、来月からステンレスフランジが月339個に増える見込み。SUS304、M8ねじで変更なし。",
+   "sec": 6.47,
+   "llm": {
+    "missed": [],
+    "extra": [
+     "M8ねじ"
+    ],
+    "traps": [
+     "SUS304"
+    ]
+   },
+   "rules": {
+    "missed": [
+     "小林"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [
+     "M8ねじ"
+    ],
+    "traps": []
+   }
+  },
+  {
+   "id": "r15",
+   "text": "不具合品 4704-2589 / S/N NH5789232 をヤマオカ製作所へ返送。窓口は品証の藤原直子、TEL 0839505102。",
+   "sec": 6.52,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r16",
+   "text": "Quote to YAMATO PRESS submitted, total JPY 286,000. Competitor seems to be 北辰ロジ.",
+   "sec": 4.68,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "JPY 286,000",
+     "北辰ロジ"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r17",
+   "text": "納入先が新潟県燕市港町1丁目23-5に変更。高橋確認済。",
+   "sec": 3.46,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "新潟県燕市港町1丁目23-5",
+     "高橋"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r18",
+   "text": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "sec": 2.63,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r19",
+   "text": "W39U-8970-G627 と ＦＺ－７９３１ は互換。図面は DWG-2024-2631 Rev.A を参照。",
+   "sec": 4.88,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r20",
+   "text": "M. Kobayashi from 東和 called re: Timing Pulley 3M-20T, needs 24VDC version by R8.12.26.",
+   "sec": 5.68,
+   "llm": {
+    "missed": [],
+    "extra": [
+     "R8.12.26"
+    ],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "東和"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [
+     "R8.12.26"
+    ],
+    "traps": []
+   }
+  },
+  {
+   "id": "r21",
+   "text": "丸栄の豊田工場向け。樹脂ギアボックスはV42S-1460-L364に切替（旧品番PZR098CBは廃番）。",
+   "sec": 10.56,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "丸栄"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r22",
+   "text": "担当佐々木→小林へ引継ぎ。メールはorder@towa-metal.co.jp宛。",
+   "sec": 4.69,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "佐々木",
+     "小林"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r23",
+   "text": "RoHS対応品。M10x1.25の細目ねじ。MB5939/8で手配。",
+   "sec": 3.02,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r24",
+   "text": "Mitsuba Seiki Co., Ltd.の田村 浩二より、ZKM-16M-GG（樹脂ギアボックス）の納期を前倒しできないか打診あり。",
+   "sec": 10.77,
+   "llm": {
+    "missed": [
+     "樹脂ギアボックス"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r25",
+   "text": "三葉からAUU-68H-ZRの値下げ要請。現行@3600円を11.80ドルにしたいとのこと。JIS B 1176準拠品で可。",
+   "sec": 6.83,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "三葉",
+     "11.80ドル"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r26",
+   "text": "中野さん曰く、来月から防振ゴムマウントが月347個に増える見込み。SUS304、M8ねじで変更なし。",
+   "sec": 5.32,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "中野"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r27",
+   "text": "不具合品 6230-3516 / L29C3430 を大和プレス工業株式会社へ返送。窓口は品証の小林 誠、TEL 0883419494。",
+   "sec": 7.64,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "L29C3430"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r28",
+   "text": "Quote to MINATO DENSO INC. submitted, total JPY 860,000. Competitor seems to be 丸栄.",
+   "sec": 5.47,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "JPY 860,000",
+     "丸栄"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r29",
+   "text": "納入先が新潟県燕市栄2丁目15-18に変更。藤原確認済。",
+   "sec": 3.81,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "新潟県燕市栄2丁目15-18",
+     "藤原"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r30",
+   "text": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "sec": 2.63,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r31",
+   "text": "9286-9563 と K02L-7587-C690 は互換。図面は DWG-2025-7784 Rev.C を参照。",
+   "sec": 6.17,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r32",
+   "text": "中野 由紀 from カネタ called re: Linear Guide Block LGB-25, needs 24VDC version by R8.11.22.",
+   "sec": 5.87,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "カネタ"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r33",
+   "text": "丸栄の豊田工場向け。精密ベアリングユニットはZDM-08F-YDに切替（旧品番ＣＵ－２７２４は廃番）。",
+   "sec": 7.65,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "丸栄"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r34",
+   "text": "担当小林→佐々木へ引継ぎ。メールはinfo@towa-metal.co.jp宛。",
+   "sec": 3.99,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "小林",
+     "佐々木"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r35",
+   "text": "RoHS対応品。M10x1.25の細目ねじ。ＴＲ－０７６７で手配。",
+   "sec": 3.93,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r36",
+   "text": "MINATO DENSO INC.の田村 浩二より、VAP-46U-GR（樹脂ギアボックス）の納期を前倒しできないか打診あり。",
+   "sec": 4.62,
+   "llm": {
+    "missed": [
+     "樹脂ギアボックス"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r37",
+   "text": "ミナトからXPH617FWの値下げ要請。現行@12.50ドルを1,150円にしたいとのこと。JIS B 1176準拠品で可。",
+   "sec": 5.66,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "ミナト",
+     "1,150円"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r38",
+   "text": "佐々木さん曰く、来月からステンレスフランジが月161個に増える見込み。SUS304、M8ねじで変更なし。",
+   "sec": 6.87,
+   "llm": {
+    "missed": [],
+    "extra": [
+     "M8ねじ"
+    ],
+    "traps": [
+     "SUS304"
+    ]
+   },
+   "rules": {
+    "missed": [
+     "佐々木"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [
+     "M8ねじ"
+    ],
+    "traps": []
+   }
+  },
+  {
+   "id": "r39",
+   "text": "不具合品 XEU370HV / LOT592910 を大和プレス工業株式会社へ返送。窓口は品証の藤原直子、TEL 085-227-7871。",
+   "sec": 6.96,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r40",
+   "text": "Quote to Mitsuba Seiki Co., Ltd. submitted, total JPY 6,837,000. Competitor seems to be 大和さん.",
+   "sec": 4.96,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "JPY 6,837,000",
+     "大和さん"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r41",
+   "text": "納入先が新潟県燕市港町5丁目19-7に変更。小林確認済。",
+   "sec": 4.18,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "新潟県燕市港町5丁目19-7",
+     "小林"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r42",
+   "text": "前回同仕様。ISO 9001の検査成績書を添付。UPSで発送。",
+   "sec": 2.63,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r43",
+   "text": "JJ4351/7 と TSW363TB は互換。図面は DWG-2019-8017 Rev.A を参照。",
+   "sec": 5.73,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r44",
+   "text": "M. Kobayashi from ミナト called re: Timing Pulley 3M-20T, needs 24VDC version by 2026-08-23.",
+   "sec": 4.94,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "ミナト"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r45",
+   "text": "北辰ロジの豊田工場向け。ステンレスフランジはT42R-5717-N077に切替（旧品番LU1252/8は廃番）。",
+   "sec": 6.95,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "北辰ロジ"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r46",
+   "text": "担当小林→田村へ引継ぎ。メールはtamura@towa-metal.co.jp宛。",
+   "sec": 4.71,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [
+     "小林",
+     "田村"
+    ],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  },
+  {
+   "id": "r47",
+   "text": "RoHS対応品。M10x1.25の細目ねじ。P/N 305-42586で手配。",
+   "sec": 2.85,
+   "llm": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "rules": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   },
+   "merged": {
+    "missed": [],
+    "extra": [],
+    "traps": []
+   }
+  }
+ ],
+ "score": {
+  "model": "llm-jp-4.1-8b",
+  "variant": "raw",
+  "A_acc": "55/57",
+  "B_llm": "missed 2/136, extra 4, traps 4",
+  "B_rules": "missed 47/136, extra 0, traps 0",
+  "B_merged": "missed 0/136, extra 4, traps 0",
+  "sec_per_item": 4.08
+ }
+}

@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}結果 {{ p.name }} - furoshiki{% endblock %}
+{% block body %}
+{% set step = "result" %}{% include "steps.html" %}
+{% if not runs %}
+<h1>まだ変換していません</h1>
+<p><a href="/p/{{ p.name }}/policy">方針を確かめて変換する →</a></p>
+{% else %}
+{% set s = rep.summary if rep else {} %}
+{% if approved %}<p class="flash ok">出力しました</p>{% endif %}
+
+<div class="stats">
+  <div><b>{{ "{:,}".format(s.rows or 0) }}</b><span>行・ファイル {{ s.tables }} 個</span></div>
+  <div class="{{ 'bad' if s.to_review else 'good' }}"><b>{{ s.to_review or 0 }}</b><span>確かめてほしい所</span></div>
+  <div class="{{ 'good' if s.numbers_hidden == s.numbers_checked else 'bad' }}"><b>{{ s.numbers_hidden }}/{{ s.numbers_checked }}</b><span>元を読めない数値</span></div>
+  <div><b>{{ s.masked_texts }}</b><span>丸ごと伏せた文</span></div>
+</div>
+
+<form method="post" action="/p/{{ p.name }}/approve" class="card decide">
+  {% if s.to_review %}<label class="check"><input type="checkbox" name="confirm_review" value="1"> 確かめてほしい所 {{ s.to_review }} 件を見ました</label>{% endif %}
+  <div class="row">
+    <button class="primary big">フォルダに出力</button>
+    <a class="button big" href="/p/{{ p.name }}/policy">方針からやり直す</a>
+  </div>
+  <p class="dim small">出力先：<code>{{ exit_dir }}</code></p>
+</form>
+
+{% if rep and rep.findings %}
+{% set shown = rep.findings[:60] %}
+<details class="card" {{ 'open' if s.to_review else '' }}>
+  <summary><h2 class="inline">漏れの疑い（{{ rep.findings|length }} 件）</h2></summary>
+  <div class="scroll"><table class="list small findings">
+    <thead><tr><th class="num">点数</th><th>どこ</th><th>なぜ</th><th>元</th><th>変換後</th><th>したこと</th></tr></thead>
+    <tbody>{% for f in shown %}
+      <tr class="{{ 'hi' if f.score >= review_at and f.done != '丸ごと伏せた' else '' }}">
+        <td class="num"><span class="score s{{ (f.score // 25) }}">{{ f.score }}</span></td>
+        <td>{{ f.table }}<br><b>{{ f.column }}</b></td><td>{{ f.why }}</td>
+        <td class="ex">{{ f.original or '' }}</td><td class="ex">{{ f.converted or '' }}</td><td>{{ f.done }}</td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  {% if rep.findings|length > 60 %}<p class="dim small">ほか {{ rep.findings|length - 60 }} 件（work/report.json）</p>{% endif %}
+</details>
+{% endif %}
+
+<h2>変換後のデータ</h2>
+{% for r in runs %}
+<section class="card wide">
+  <h3>{{ r.table }} <span class="dim small">{{ "{:,}".format(r.rows) }} 行</span></h3>
+  {% for n in r.notes %}<p class="note">{{ n }}</p>{% endfor %}
+  {% if previews.get(r.table) %}{% set pv = previews[r.table] %}
+  <div class="scroll"><table class="preview">
+    <thead><tr>{% for c in pv.columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for row in pv.rows %}<tr>{% for v in row %}<td>{{ v if v is not none else '' }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  {% if originals.get(r.table) %}{% set ov = originals[r.table] %}
+  <details><summary>元のデータ</summary>
+  <div class="scroll"><table class="preview orig">
+    <thead><tr>{% for c in ov.columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for row in ov.rows %}<tr>{% for v in row %}<td>{{ v if v is not none else '' }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div></details>
+  {% endif %}
+  {% endif %}
+  <details><summary>列ごとにしたこと</summary>
+    <table class="list small">{% for col, what in r.columns.items() %}<tr><td>{{ col }}</td><td>{{ what }}</td></tr>{% endfor %}</table>
+    {% for col, ft in r.freetext.items() %}<p class="small">{{ col }}：{{ ft.texts }} 種類の文（LLM に聞いた {{ ft.asked or 0 }}・見直した {{ ft.reviewed or 0 }}・丸ごと伏せた {{ ft.masked or 0 }}）。見つけたもの {{ ft.found or 'なし' }}</p>{% endfor %}
+  </details>
+</section>
+{% endfor %}
+
+{% if rep and rep.numbers %}
+<details class="card"><summary>数値の順位相関（0 に近いほど元を読めない）</summary>
+  <table class="list small">{% for x in rep.numbers %}<tr><td>{{ x.table }}</td><td>{{ x.name }}</td>
+    <td class="num {{ 'bad' if x.rho is not none and (x.rho|abs) >= 0.3 else '' }}">{{ x.rho if x.rho is not none else '-' }}</td></tr>{% endfor %}</table>
+  <p class="dim small">LLM：{{ rep.llm }}・LLM に聞いた文 {{ s.asked_llm }}</p>
+</details>
+{% endif %}
+{% endif %}
+{% endblock %}

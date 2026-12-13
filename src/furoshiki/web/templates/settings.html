@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}設定 - furoshiki{% endblock %}
+{% block body %}
+<h1>LLM の設定</h1>
+<p class="lead">OpenAI 互換の API（llama.cpp・Ollama・LM Studio など）につなぎます。なくても動きます。</p>
+<form method="post" action="/settings" class="card">
+  <label>接続先の URL <input name="base_url" value="{{ s.base_url or '' }}" placeholder="http://127.0.0.1:11434/v1" size="40"></label>
+  <label>モデル名 <input name="model" value="{{ s.model or '' }}" placeholder="空なら最初のモデル"></label>
+  <label>API キー（要るときだけ） <input name="api_key" type="password" value="" placeholder="{{ '保存済み（変えるときだけ入れる）' if s.api_key else '' }}" autocomplete="off"></label>
+  {% if s.api_key %}<input type="hidden" name="keep_key" value="1">{% endif %}
+  <label>同時に聞く数 <input name="parallel" type="number" min="1" max="16" value="{{ s.parallel or 4 }}" class="short"></label>
+  <label class="check"><input type="checkbox" name="no_think" value="1" {{ 'checked' if s.no_think else '' }}> 考えずに答えさせる
+    <span class="dim small">（Qwen など。LLM-jp は非対応）</span></label>
+  <label class="check"><input type="checkbox" name="enabled" value="1" {{ 'checked' if s.get('enabled', True) else '' }}> LLM を使う</label>
+  <button>保存する</button>
+</form>
+<div class="row">
+  <form method="post" action="/settings/test"><button>接続を試す</button></form>
+  <form method="post" action="/settings/discover"><button>この PC の LLM を探す</button></form>
+</div>
+{% if found is not none %}
+<section class="card">
+  <h2>見つかった LLM</h2>
+  {% if found %}<ul>{% for f in found %}<li><code>{{ f.base_url }}</code>：{{ f.models|join("、") }}</li>{% endfor %}</ul>
+  {% else %}<p class="dim">見つかりませんでした（同梱の LLM は <code>docker compose --profile llm up</code> で起動します）。</p>{% endif %}
+</section>
+{% endif %}
+{% endblock %}

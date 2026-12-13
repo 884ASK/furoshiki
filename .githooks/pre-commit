@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# furoshiki: stop real data, client data and keys from entering Git. See scripts/check_commit.py.
+exec python3 "$(git rev-parse --show-toplevel)/scripts/check_commit.py"

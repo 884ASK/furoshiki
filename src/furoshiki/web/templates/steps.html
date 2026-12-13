@@ -1,0 +1,6 @@
+{% set steps = [("data", "① ファイル", "/"), ("policy", "② 方針", ("/p/" ~ p.name ~ "/policy") if p else ""), ("result", "③ 結果", ("/p/" ~ p.name ~ "/result") if p else "")] %}
+<ol class="steps">
+{% for key, label, url in steps %}
+  <li class="{{ 'now' if key == step else '' }}">{% if url %}<a href="{{ url }}">{{ label }}</a>{% else %}<span>{{ label }}</span>{% endif %}</li>
+{% endfor %}
+</ol>
